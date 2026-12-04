@@ -1,0 +1,69 @@
+{
+  "currency": "USD Millions",
+  "founders": [
+    {"name": "Founder A", "shares": 5.0},
+    {"name": "Founder B", "shares": 3.0}
+  ],
+  "existing_option_pool_shares": 1.0,
+  "rounds": [
+    {
+      "name": "Seed",
+      "pre_money_valuation": 8.0,
+      "investment": 2.0,
+      "option_pool_target_pct": 0.10,
+      "convertibles": [
+        {
+          "name": "Seed SAFE",
+          "instrument": "SAFE",
+          "amount": 0.6,
+          "discount_pct": 20.0,
+          "valuation_cap": 6.0,
+          "interest_rate": 0.0,
+          "years": 1.0
+        }
+      ]
+    },
+    {
+      "name": "Series A",
+      "pre_money_valuation": 25.0,
+      "investment": 10.0,
+      "option_pool_target_pct": 0.10,
+      "convertibles": [
+        {
+          "name": "Bridge CCD",
+          "instrument": "CCD",
+          "amount": 1.0,
+          "discount_pct": 20.0,
+          "valuation_cap": 18.0,
+          "interest_rate": 0.08,
+          "years": 2.0
+        }
+      ]
+    },
+    {
+      "name": "Series B",
+      "pre_money_valuation": 60.0,
+      "investment": 20.0,
+      "option_pool_target_pct": 0.08,
+      "convertibles": [
+        {
+          "name": "Series B SAFE",
+          "instrument": "SAFE",
+          "amount": 2.0,
+          "discount_pct": 15.0,
+          "valuation_cap": 45.0,
+          "interest_rate": 0.0,
+          "years": 1.0
+        }
+      ]
+    },
+    {
+      "name": "Series C",
+      "pre_money_valuation": 120.0,
+      "investment": 30.0,
+      "option_pool_target_pct": 0.05,
+      "convertibles": []
+    }
+  ],
+  "exit_values": [20.0, 50.0, 100.0, 250.0]
+}

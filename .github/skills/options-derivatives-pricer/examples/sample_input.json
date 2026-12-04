@@ -1,0 +1,16 @@
+{
+  "currency": "USD per share",
+  "underlying_price": 100.0,
+  "strike_price": 100.0,
+  "risk_free_rate": 0.05,
+  "dividend_yield": 0.01,
+  "volatility": 0.2,
+  "time_to_expiry_years": 1.0,
+  "option_type": "call",
+  "binomial_steps": 500,
+  "strategy_positions": [
+    {"type": "call", "side": "long", "strike": 100.0, "premium": 10.45, "quantity": 1},
+    {"type": "call", "side": "short", "strike": 110.0, "premium": 5.0, "quantity": 1}
+  ],
+  "strategy_spot_scenarios": [80, 100, 110, 120]
+}

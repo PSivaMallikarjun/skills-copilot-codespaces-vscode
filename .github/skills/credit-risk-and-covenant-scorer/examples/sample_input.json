@@ -1,0 +1,44 @@
+{
+  "currency": "INR Crores",
+  "covenants": {
+    "maximum_net_debt_to_ebitda": 3.5,
+    "minimum_dscr": 1.25,
+    "minimum_interest_coverage": 2.0
+  },
+  "quarters": [
+    {
+      "period": "FY2025 Q1",
+      "ebitda": 120.0,
+      "cfads": 95.0,
+      "total_debt": 850.0,
+      "cash": 90.0,
+      "interest_expense": 40.0,
+      "scheduled_principal": 25.0,
+      "revenue": 620.0,
+      "total_assets": 1500.0,
+      "retained_earnings": 310.0,
+      "ebit": 95.0,
+      "market_equity": 900.0,
+      "total_liabilities": 900.0,
+      "current_assets": 420.0,
+      "current_liabilities": 350.0
+    },
+    {
+      "period": "FY2025 Q2",
+      "ebitda": 128.0,
+      "cfads": 103.0,
+      "total_debt": 830.0,
+      "cash": 105.0,
+      "interest_expense": 38.0,
+      "scheduled_principal": 25.0,
+      "revenue": 655.0,
+      "total_assets": 1530.0,
+      "retained_earnings": 335.0,
+      "ebit": 102.0,
+      "market_equity": 940.0,
+      "total_liabilities": 910.0,
+      "current_assets": 445.0,
+      "current_liabilities": 355.0
+    }
+  ]
+}

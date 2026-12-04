@@ -1,0 +1,49 @@
+{
+  "currency": "INR Crores",
+  "periods": [
+    {
+      "year": 2024,
+      "revenue": 1000.0,
+      "cogs": 550.0,
+      "net_income": 80.0,
+      "ebit": 120.0,
+      "ebt": 100.0,
+      "opening": {
+        "accounts_receivable": 90.0,
+        "inventory": 70.0,
+        "accounts_payable": 65.0,
+        "total_assets": 760.0,
+        "equity": 380.0
+      },
+      "closing": {
+        "accounts_receivable": 110.0,
+        "inventory": 85.0,
+        "accounts_payable": 72.0,
+        "total_assets": 840.0,
+        "equity": 420.0
+      }
+    },
+    {
+      "year": 2025,
+      "revenue": 1200.0,
+      "cogs": 650.0,
+      "net_income": 100.0,
+      "ebit": 160.0,
+      "ebt": 130.0,
+      "opening": {
+        "accounts_receivable": 110.0,
+        "inventory": 85.0,
+        "accounts_payable": 72.0,
+        "total_assets": 840.0,
+        "equity": 420.0
+      },
+      "closing": {
+        "accounts_receivable": 135.0,
+        "inventory": 100.0,
+        "accounts_payable": 80.0,
+        "total_assets": 940.0,
+        "equity": 475.0
+      }
+    }
+  ]
+}

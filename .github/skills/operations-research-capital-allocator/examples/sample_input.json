@@ -1,0 +1,11 @@
+{
+  "currency": "INR Crores",
+  "budget": 100.0,
+  "projects": [
+    {"name": "PlantAutomation", "capital_cost": 60.0, "npv": 45.0},
+    {"name": "NewProductLine", "capital_cost": 50.0, "npv": 40.0},
+    {"name": "SolarUpgrade", "capital_cost": 40.0, "npv": 33.0},
+    {"name": "ERPRefresh", "capital_cost": 30.0, "npv": 18.0}
+  ],
+  "mutually_exclusive_groups": [["PlantAutomation", "NewProductLine"]]
+}

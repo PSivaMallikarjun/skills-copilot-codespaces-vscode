@@ -1,0 +1,35 @@
+{
+  "currency": "USD Millions",
+  "prior_year": {
+    "receivables": 80.0,
+    "sales": 1000.0,
+    "gross_profit": 400.0,
+    "current_assets": 300.0,
+    "net_ppe": 400.0,
+    "depreciation": 40.0,
+    "selling_general_admin": 200.0,
+    "total_assets": 1000.0,
+    "total_liabilities": 500.0,
+    "net_income": 100.0,
+    "operating_cash_flow": 110.0,
+    "long_term_debt": 300.0,
+    "current_liabilities": 200.0,
+    "shares_outstanding": 100.0
+  },
+  "current_year": {
+    "receivables": 100.0,
+    "sales": 1100.0,
+    "gross_profit": 418.0,
+    "current_assets": 340.0,
+    "net_ppe": 390.0,
+    "depreciation": 42.0,
+    "selling_general_admin": 220.0,
+    "total_assets": 1100.0,
+    "total_liabilities": 510.0,
+    "net_income": 120.0,
+    "operating_cash_flow": 145.0,
+    "long_term_debt": 280.0,
+    "current_liabilities": 220.0,
+    "shares_outstanding": 100.0
+  }
+}

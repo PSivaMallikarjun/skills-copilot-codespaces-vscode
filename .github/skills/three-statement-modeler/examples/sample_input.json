@@ -1,0 +1,30 @@
+{
+  "currency": "INR Crores",
+  "base_revenue": 1000.0,
+  "years": [2026, 2027, 2028],
+  "opening_balance_sheet": {
+    "cash": 50.0,
+    "accounts_receivable": 40.0,
+    "inventory": 30.0,
+    "net_ppe": 100.0,
+    "accounts_payable": 25.0,
+    "debt": 70.0,
+    "share_capital": 80.0,
+    "retained_earnings": 45.0
+  },
+  "assumptions": {
+    "revenue_growth": [0.10, 0.08, 0.06],
+    "ebitda_margin": [0.22, 0.23, 0.24],
+    "cogs_pct_revenue": [0.55, 0.54, 0.53],
+    "da_pct_revenue": [0.05, 0.05, 0.05],
+    "tax_rate": [0.25, 0.25, 0.25],
+    "interest_rate": [0.08, 0.08, 0.08],
+    "ar_days": [45.0, 45.0, 45.0],
+    "inventory_days": [35.0, 35.0, 35.0],
+    "ap_days": [30.0, 30.0, 30.0],
+    "capex_pct_revenue": [0.06, 0.06, 0.06],
+    "debt_draws": [10.0, 0.0, 0.0],
+    "debt_repayments": [5.0, 10.0, 15.0],
+    "dividend_payout_pct": [0.20, 0.20, 0.20]
+  }
+}

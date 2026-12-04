@@ -1,0 +1,25 @@
+{
+  "currency": "INR Crores",
+  "opening_cash_inr_crores": 250.0,
+  "minimum_cash_inr_crores": 100.0,
+  "fx_shock_pct": 0.08,
+  "weekly_flows": [
+    {"week": 1, "inflows_inr_crores": 42.0, "outflows_inr_crores": 38.0, "net_usd_exposure_usd_millions": 0.40, "spot_usd_inr": 83.0, "forward_usd_inr": 83.4, "hedge_ratio": 0.70},
+    {"week": 2, "inflows_inr_crores": 40.0, "outflows_inr_crores": 39.0, "net_usd_exposure_usd_millions": -0.15, "spot_usd_inr": 83.1, "forward_usd_inr": 83.5, "hedge_ratio": 0.65},
+    {"week": 3, "inflows_inr_crores": 45.0, "outflows_inr_crores": 41.0, "net_usd_exposure_usd_millions": 0.30, "spot_usd_inr": 83.2, "forward_usd_inr": 83.6, "hedge_ratio": 0.70},
+    {"week": 4, "inflows_inr_crores": 43.0, "outflows_inr_crores": 40.0, "net_usd_exposure_usd_millions": 0.10, "spot_usd_inr": 83.3, "forward_usd_inr": 83.7, "hedge_ratio": 0.70},
+    {"week": 5, "inflows_inr_crores": 44.0, "outflows_inr_crores": 42.0, "net_usd_exposure_usd_millions": -0.20, "spot_usd_inr": 83.4, "forward_usd_inr": 83.8, "hedge_ratio": 0.65},
+    {"week": 6, "inflows_inr_crores": 46.0, "outflows_inr_crores": 43.0, "net_usd_exposure_usd_millions": 0.35, "spot_usd_inr": 83.5, "forward_usd_inr": 83.9, "hedge_ratio": 0.70},
+    {"week": 7, "inflows_inr_crores": 44.0, "outflows_inr_crores": 43.0, "net_usd_exposure_usd_millions": 0.25, "spot_usd_inr": 83.6, "forward_usd_inr": 84.0, "hedge_ratio": 0.70},
+    {"week": 8, "inflows_inr_crores": 47.0, "outflows_inr_crores": 44.0, "net_usd_exposure_usd_millions": -0.10, "spot_usd_inr": 83.7, "forward_usd_inr": 84.1, "hedge_ratio": 0.60},
+    {"week": 9, "inflows_inr_crores": 45.0, "outflows_inr_crores": 42.0, "net_usd_exposure_usd_millions": 0.45, "spot_usd_inr": 83.8, "forward_usd_inr": 84.2, "hedge_ratio": 0.70},
+    {"week": 10, "inflows_inr_crores": 46.0, "outflows_inr_crores": 44.0, "net_usd_exposure_usd_millions": 0.20, "spot_usd_inr": 83.9, "forward_usd_inr": 84.3, "hedge_ratio": 0.70},
+    {"week": 11, "inflows_inr_crores": 48.0, "outflows_inr_crores": 45.0, "net_usd_exposure_usd_millions": -0.25, "spot_usd_inr": 84.0, "forward_usd_inr": 84.4, "hedge_ratio": 0.65},
+    {"week": 12, "inflows_inr_crores": 46.0, "outflows_inr_crores": 44.0, "net_usd_exposure_usd_millions": 0.35, "spot_usd_inr": 84.1, "forward_usd_inr": 84.5, "hedge_ratio": 0.70},
+    {"week": 13, "inflows_inr_crores": 50.0, "outflows_inr_crores": 47.0, "net_usd_exposure_usd_millions": 0.50, "spot_usd_inr": 84.2, "forward_usd_inr": 84.6, "hedge_ratio": 0.75}
+  ],
+  "swaps": [
+    {"name": "INR pay-fixed swap", "notional_inr_crores": 200.0, "direction": "pay_fixed", "fixed_rate": 0.070, "floating_rate": 0.075, "period_fraction": 0.25, "settlement_week": 13},
+    {"name": "USD receive-fixed swap", "notional_inr_crores": 80.0, "direction": "receive_fixed", "fixed_rate": 0.065, "floating_rate": 0.072, "period_fraction": 0.25, "settlement_week": 13}
+  ]
+}

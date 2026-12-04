@@ -1,0 +1,31 @@
+{
+  "currency": "INR Crores",
+  "buyer": {
+    "net_income": 600.0,
+    "shares": 100.0,
+    "share_price": 50.0,
+    "cash_available": 250.0,
+    "cash_yield": 0.04
+  },
+  "target": {
+    "net_income": 80.0,
+    "shares": 20.0,
+    "share_price": 30.0,
+    "debt": 160.0,
+    "cash": 40.0,
+    "book_equity": 420.0
+  },
+  "premium_pct": 0.20,
+  "cash_pct": 0.50,
+  "stock_pct": 0.50,
+  "debt_interest_rate": 0.09,
+  "tax_rate": 0.25,
+  "transaction_fees": 15.0,
+  "ppe_step_up": 80.0,
+  "ppe_useful_life": 10.0,
+  "identifiable_intangibles": 150.0,
+  "intangible_useful_life": 10.0,
+  "synergies": 70.0,
+  "year1_synergy_realization_pct": 0.60,
+  "year2_synergy_realization_pct": 0.90
+}

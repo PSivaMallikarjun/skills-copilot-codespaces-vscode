@@ -1,0 +1,29 @@
+{
+  "currency": "INR Crores",
+  "tax_rates": {
+    "section_115baa_rate": 0.22,
+    "normal_regime_rate": 0.25,
+    "mat_rate": 0.15,
+    "surcharge_rate": 0.10,
+    "cess_rate": 0.04,
+    "deferred_tax_rate": 0.25168
+  },
+  "taxable_income": {
+    "after_115baa_adjustments": 1000.0,
+    "normal_regime": 1100.0,
+    "adjusted_book_profit_for_mat": 900.0
+  },
+  "temporary_differences": [
+    {"name": "Plant and equipment", "classification": "asset", "companies_act_carrying_amount": 100.0, "income_tax_act_tax_base": 80.0},
+    {"name": "Accrued expense provision", "classification": "liability", "companies_act_carrying_amount": 70.0, "income_tax_act_tax_base": 50.0}
+  ],
+  "gst": {
+    "annual_taxable_sales": 1000.0,
+    "annual_taxable_purchases": 600.0,
+    "output_gst_rate": 0.18,
+    "input_gst_rate": 0.18,
+    "eligible_itc_pct": 0.80,
+    "itc_lag_days": 90,
+    "working_capital_rate": 0.12
+  }
+}

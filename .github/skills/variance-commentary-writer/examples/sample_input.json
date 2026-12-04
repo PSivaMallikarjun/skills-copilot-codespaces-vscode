@@ -1,0 +1,34 @@
+{
+  "currency": "USD Millions",
+  "budget_ebitda": 42.0,
+  "actual_ebitda": 47.5,
+  "products": [
+    {
+      "name": "Platform A",
+      "budget_volume": 100.0,
+      "actual_volume": 112.0,
+      "budget_price": 18.0,
+      "actual_price": 19.0,
+      "budget_fx": 1.0,
+      "actual_fx": 1.0
+    },
+    {
+      "name": "Platform B",
+      "budget_volume": 70.0,
+      "actual_volume": 65.0,
+      "budget_price": 25.0,
+      "actual_price": 26.5,
+      "budget_fx": 1.0,
+      "actual_fx": 1.02
+    },
+    {
+      "name": "Platform C",
+      "budget_volume": 45.0,
+      "actual_volume": 50.0,
+      "budget_price": 32.0,
+      "actual_price": 31.0,
+      "budget_fx": 1.0,
+      "actual_fx": 0.99
+    }
+  ]
+}

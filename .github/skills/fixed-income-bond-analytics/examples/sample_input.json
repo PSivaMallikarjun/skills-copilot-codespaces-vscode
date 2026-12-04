@@ -1,0 +1,11 @@
+{
+  "currency": "INR",
+  "face_value": 1000.0,
+  "annual_coupon_rate": 0.06,
+  "years_to_maturity": 8,
+  "market_price": 950.0,
+  "coupon_frequency": 2,
+  "call_price": 1020.0,
+  "years_to_call": 4,
+  "yield_shocks_bps": [-200, -100, 100, 200]
+}

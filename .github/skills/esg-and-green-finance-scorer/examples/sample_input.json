@@ -1,0 +1,23 @@
+{
+  "currency": "USD Millions",
+  "base_currency_units_per_reported_unit": 1000000,
+  "revenue": 500.0,
+  "ebitda": 80.0,
+  "emissions_tonnes": {"scope_1": 10000, "scope_2": 5000, "scope_3": 2000},
+  "carbon_price_per_tonne": 50.0,
+  "esg_score_components": [
+    {"name": "Environment", "score": 80, "weight": 0.4},
+    {"name": "Social", "score": 70, "weight": 0.3},
+    {"name": "Governance", "score": 90, "weight": 0.3}
+  ],
+  "sustainability_linked_loan_kpis": [
+    {"name": "Emissions intensity", "baseline": 40.0, "target": 30.0, "current": 28.0, "direction": "lower"},
+    {"name": "Recordable incident rate", "baseline": 1.2, "target": 1.0, "current": 1.1, "direction": "lower"}
+  ],
+  "loan_margin": {"step_up_bps": 25, "step_down_bps": 10},
+  "green_bond": {
+    "alignment_framework": "ICMA Green Bond Principles (issuer-reported)",
+    "proceeds": 100.0,
+    "eligible_green_expenditure": 88.0
+  }
+}

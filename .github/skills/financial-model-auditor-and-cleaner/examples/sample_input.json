@@ -1,0 +1,13 @@
+{
+  "currency": "USD Millions",
+  "tolerance": 0.01,
+  "model_checks": {
+    "subtotals": [
+      {"name": "Gross profit", "components": [500.0, -200.0], "reported_total": 300.0},
+      {"name": "Operating income", "components": [300.0, -180.0], "reported_total": 121.0}
+    ],
+    "balances": [
+      {"name": "FY2025 balance sheet", "assets": 1000.0, "liabilities": 450.0, "equity": 540.0}
+    ]
+  }
+}

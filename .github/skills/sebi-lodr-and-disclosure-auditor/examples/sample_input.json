@@ -1,0 +1,33 @@
+{
+  "annual_consolidated_turnover_inr_crore": 2000.0,
+  "materiality_cap_inr_crore": 1000.0,
+  "materiality_turnover_pct": 0.10,
+  "transactions": [
+    {
+      "name": "Group technology services",
+      "amount_inr_crore": 250.0,
+      "related_party": true,
+      "related_party_name": "Group Technology Ltd",
+      "audit_committee_prior_approval": true,
+      "shareholder_prior_approval": false,
+      "included_in_half_yearly_disclosure": true
+    },
+    {
+      "name": "Director-owned lease",
+      "amount_inr_crore": 50.0,
+      "related_party": true,
+      "related_party_name": "Director Properties LLP",
+      "audit_committee_prior_approval": true,
+      "shareholder_prior_approval": false,
+      "included_in_half_yearly_disclosure": true
+    },
+    {"name": "Independent supplier", "amount_inr_crore": 900.0, "related_party": false}
+  ],
+  "periodic_disclosure_checklist": {
+    "audit_committee_approval_policy_in_place": true,
+    "related_party_transaction_policy_in_place": true,
+    "half_yearly_rpt_disclosure_filed": true,
+    "quarterly_compliance_report_filed": false,
+    "annual_secretarial_compliance_report_filed": true
+  }
+}

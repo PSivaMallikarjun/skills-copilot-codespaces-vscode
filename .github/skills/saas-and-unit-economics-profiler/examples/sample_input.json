@@ -1,0 +1,16 @@
+{
+  "currency": "USD",
+  "monthly_arpu": 120.0,
+  "gross_margin_pct": 0.78,
+  "monthly_logo_churn_pct": 0.025,
+  "cac": 600.0,
+  "starting_mrr": 1000000.0,
+  "expansion_mrr": 250000.0,
+  "contraction_mrr": 30000.0,
+  "churned_mrr": 80000.0,
+  "ending_mrr": 1140000.0,
+  "arr_growth_pct": 0.225,
+  "ebitda_margin_pct": -0.08,
+  "net_burn": 600000.0,
+  "net_new_arr": 2700000.0
+}

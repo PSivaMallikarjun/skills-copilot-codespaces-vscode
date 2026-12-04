@@ -1,0 +1,17 @@
+{
+  "currency": "INR Crores",
+  "assets": [
+    {"name": "GovernmentBondPortfolio", "market_value": 500.0, "modified_duration": 5.2, "inflation_sensitivity": -0.3, "fx_exposure": 0.0},
+    {"name": "ExportEquities", "market_value": 300.0, "modified_duration": 2.0, "inflation_sensitivity": 0.25, "fx_exposure": 120.0},
+    {"name": "DomesticCash", "market_value": 200.0, "modified_duration": 0.1, "inflation_sensitivity": -0.1, "fx_exposure": 0.0}
+  ],
+  "liabilities": [
+    {"name": "FixedRateBonds", "balance": 250.0, "debt_type": "fixed", "modified_duration": 4.0, "inflation_sensitivity": 0.0, "fx_exposure": 0.0},
+    {"name": "FloatingBankDebt", "balance": 180.0, "debt_type": "floating", "modified_duration": 0.25, "floating_rate_beta": 0.9, "inflation_sensitivity": 0.0, "fx_exposure": 0.0},
+    {"name": "USDLoan", "balance": 70.0, "debt_type": "fixed", "modified_duration": 2.0, "inflation_sensitivity": 0.0, "fx_exposure": 70.0}
+  ],
+  "scenarios": [
+    {"name": "RBI tightening and rupee depreciation", "rbi_rate_change_bps": 150, "inflation_change_pct": 1.5, "fx_change_pct": 8.0},
+    {"name": "Disinflation and rate cuts", "rbi_rate_change_bps": -100, "inflation_change_pct": -1.0, "fx_change_pct": -3.0}
+  ]
+}
